@@ -1,106 +1,79 @@
-import docport from "./docport.jpeg";
-import bloghexa from "./bloghexa.jpeg";
-import molocart from "./molocart.jpeg";
-import asaihomes from "./asaihomes.jpeg";
+import docport from "./docport-card.jpg";
+import lena from "./lena-card.jpg";
+import molocart from "./molocart-card.jpg";
+import drivio from "./drivio-card.jpg";
 
 export const HERO_CONTENT = `I am a passionate full stack developer with a knack for crafting robust and scalable web applications. With 5 years of hands-on experience, I have honed my skills in front-end technologies like React and Next.js, as well as back-end technologies like Node.js, MySQL, PostgreSQL, and MongoDB. My goal is to leverage my expertise to create innovative solutions that drive business growth and deliver exceptional user experiences.`;
 
 export const ABOUT_TEXT = `I am a dedicated and versatile full stack developer with a passion for creating efficient and user-friendly web applications. With 5 years of professional experience, I have worked with a variety of technologies, including React, Next.js, Node.js, MySQL, PostgreSQL, and MongoDB. My journey in web development began with a deep curiosity for how things work, and it has evolved into a career where I continuously strive to learn and adapt to new challenges. I thrive in collaborative environments and enjoy solving complex problems to deliver high-quality solutions. Outside of coding, I enjoy staying active, exploring new technologies, and contributing to open-source projects.`;
 
-export const EXPERIENCES = [
-  {
-    year: "2023 - Present",
-    role: "Senior Full Stack Developer",
-    company: "Google Inc.",
-    description: `Led a team in developing and maintaining web applications using JavaScript, React.js, and Node.js. Implemented RESTful APIs and integrated with MongoDB databases. Collaborated with stakeholders to define project requirements and timelines.`,
-    technologies: ["Javascript", "React.js", "Next.js", "mongoDB"],
-  },
-  {
-    year: "2022 - 2023",
-    role: "Frontend Developer",
-    company: "Adobe",
-    description: `Designed and developed user interfaces for web applications using Next.js and React. Worked closely with backend developers to integrate frontend components with Node.js APIs. Implemented responsive designs and optimized frontend performance.`,
-    technologies: ["HTML", "CSS", "Vue.js", "mySQL"],
-  },
-  {
-    year: "2021 - 2022",
-    role: "Full Stack Developer",
-    company: "Facebook",
-    description: `Developed and maintained web applications using JavaScript, React.js, and Node.js. Designed and implemented RESTful APIs for data communication. Collaborated with cross-functional teams to deliver high-quality software products on schedule.`,
-    technologies: ["Python", "Svelte", "Three.js", "Postgres"],
-  },
-  {
-    year: "2020 - 2021",
-    role: "Software Engineer",
-    company: "Paypal",
-    description: `Contributed to the development of web applications using JavaScript, React.js, and Node.js. Managed databases and implemented data storage solutions using MongoDB. Worked closely with product managers to prioritize features and enhancements.`,
-    technologies: ["Ruby", "Rails", "PHP", "Sqlite"],
-  },
-];
-
 export const PROJECTS = [
   {
     title: "DocPort",
     image: docport,
+    tone: "#dceee8",
     description:
-      "DocPort is an online medical appointment platform that streamlines how patients schedule and manage doctor visits. It offers secure booking, Paystack payments, and dedicated portals for both administrators and doctors.",
+      "DocPort is a full-stack medical appointment booking platform built for patients, doctors, and clinic admins. It combines race-condition-safe slot scheduling, server-verified Paystack payments, and role-based dashboards across three independently deployed apps.",
     features: [
-      "Secure online appointment booking",
-      "Paystack payment integration",
-      "Admin dashboard for managing users and appointments",
-      "Doctor portal for schedules and availability",
-      "Real-time updates and notifications",
+      "Atomic appointment booking with automatic 15-minute hold expiry for abandoned online checkouts",
+      "Server-verified Paystack online payments alongside a pay-at-visit cash option",
+      "Role-scoped JWT auth (Patient, Doctor, Admin) with 6-digit OTP password reset and rate limiting",
+      "Dedicated Admin and Doctor portals for onboarding doctors, toggling availability, and tracking earnings",
+      "Cloudinary profile image uploads and Vitest + Supertest backend integration tests",
     ],
-    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "Paystack "],
-    vercel: "https://docport-eta.vercel.app/", // <--- UPDATE THIS
+    technologies: ["MongoDB", "Express.js", "React", "Node.js", "Paystack"],
+    vercel: "https://docport-eta.vercel.app/",
   },
 
   {
-    title: "BlogHexa",
-    image: bloghexa,
+    title: "Lena",
+    image: lena,
+    tone: "#e6e3f5",
     description:
-      "BlogHexa is a real-time blogging platform built for seamless content creation and reading. It includes instant blog updates, a dedicated admin panel for managing posts and users, and secure authentication.",
+      "Lena is a full-stack learning management system (LMS) that connects educators and learners through structured video courses. It features secure Firebase authentication, Paystack payments, and dedicated experiences for both students and educators.",
     features: [
-      "Real-time blog publishing",
-      "Admin dashboard for content management",
-      "User and admin authentication",
-      "Responsive and modern UI",
-      "Fast MERN API performance",
+      "Role-based student and educator portals with invite-gated tutor access",
+      "Paystack payment integration with webhook verification and instant free enrollment",
+      "Interactive course player with YouTube lessons and lecture progress tracking",
+      "Educator dashboard for creating, editing, and publishing courses while tracking earnings",
+      "Course search, free lesson previews, and enrolled student ratings",
     ],
-    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
-    vercel: "https://bloghexa.vercel.app/", // <--- UPDATE THIS
+    technologies: ["React.js", "Node.js", "Express.js", "Firebase", "Paystack"],
+    vercel: "https://lena-one.vercel.app/",
   },
 
   {
-    title: "Molocart",
+    title: "MoloCart",
     image: molocart,
+    tone: "#e5f0dc",
     description:
-      "Molocart is an e-commerce platform for fresh foods and vegetables, offering fast delivery, affordability, and secure payment options including Paystack and Cash on Delivery.",
+      "MoloCart is a full-stack online grocery shopping platform that makes browsing, ordering, and managing fresh groceries seamless. It features a responsive storefront, Korapay and Cash on Delivery checkout, and a dedicated seller dashboard for inventory and order management.",
     features: [
-      "Fresh food and vegetable marketplace",
-      "Paystack payment integration",
-      "Cash on Delivery (COD) support",
-      "Merchant product and order management",
-      "Responsive and optimized UI",
+      "Category browsing, live search, and persistent shopping cart",
+      "Korapay online payment and Cash on Delivery (COD) checkout",
+      "Seller dashboard for adding products, stock control, and order tracking",
+      "Cloudinary image uploads and optimized media delivery",
+      "Secure JWT authentication with 6-digit OTP password reset",
     ],
-    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "Paystack"],
-    vercel: "https://molocart.vercel.app", // <--- UPDATE THIS
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "Korapay"],
+    vercel: "https://molocart.vercel.app",
   },
 
   {
-    title: "AsaiHomes",
-    image: asaihomes,
+    title: "Drivio",
+    image: drivio,
+    tone: "#f0e4d2",
     description:
-      "AsaiHomes is a modern front-end real estate platform showcasing premium homes across Nigeria. It blends luxury and affordability with smooth navigation and a responsive design.",
+      "Drivio is a peer-to-peer car rental platform that streamlines how renters discover, book, and pay for vehicles across African cities. It offers verified listings, Flutterwave payments with automated refunds, and dedicated portals for both car owners and administrators.",
     features: [
-      "Modern real estate showcase",
-      "Responsive front-end design",
-      "Basin form integration for inquiries",
-      "Smooth navigation and clean UI",
-      "High-quality visuals for immersive viewing",
+      "Date-range availability search and secure online car booking",
+      "Flutterwave payment integration with 15-minute booking holds and auto-refunds",
+      "Owner dashboard for multi-photo listings, availability, bookings, and monthly revenue",
+      "Admin verification portal for reviewing vehicle registration and insurance documents",
+      "JWT authentication with 6-digit OTP password recovery and ImageKit media hosting",
     ],
-    technologies: ["React", "Vite", "Tailwind CSS", "Basin"],
-    vercel: "https://asaihomes.vercel.app/", // <--- UPDATE THIS
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "Flutterwave"],
+    vercel: "https://drivio-one.vercel.app/",
   },
 ];
 

@@ -105,24 +105,24 @@ const ProjectMediaCard = ({ project }) => {
 
 const Projects = () => {
   return (
-    <section className="py-24 px-6 lg:px-12">
+    <section className="py-16 px-6 lg:px-12">
       {/* HEADER */}
       <motion.h2
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
         viewport={{ once: true }}
-        className="bg-gradient-to-r from-stone-300 to-gray-500 bg-clip-text text-transparent text-4xl text-center mb-16 tracking-tight"
+        className="bg-gradient-to-r from-stone-300 to-gray-500 bg-clip-text text-transparent text-4xl text-center mb-10 tracking-tight"
       >
         Projects
       </motion.h2>
 
-      {/* REDUCED SPACING ON SMALL SCREENS */}
-      <div className="space-y-16 sm:space-y-24 lg:space-y-28">
+      {/* PROJECT LIST */}
+      <div className="space-y-12 sm:space-y-16 lg:space-y-20">
         {PROJECTS.map((project, index) => (
           <div
             key={project.title}
-            className={`flex flex-col lg:flex-row items-start gap-10 sm:gap-16 ${
+            className={`flex flex-col lg:flex-row items-start gap-6 sm:gap-8 lg:gap-12 ${
               index % 2 !== 0 ? "lg:flex-row-reverse" : ""
             }`}
           >
@@ -131,7 +131,7 @@ const Projects = () => {
               <ProjectMediaCard project={project} />
 
               {project.vercel && (
-                <div className="mt-5">
+                <div className="mt-3.5">
                   <a
                     href={project.vercel}
                     target="_blank"
@@ -157,7 +157,7 @@ const Projects = () => {
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true, margin: "-50px" }}
-              className="flex-1 max-w-xl space-y-5"
+              className="flex-1 max-w-xl space-y-4"
             >
               <motion.h3
                 variants={fadeItem}

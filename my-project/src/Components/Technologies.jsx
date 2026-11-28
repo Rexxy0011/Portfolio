@@ -1,4 +1,3 @@
-import React from "react";
 import { motion } from "framer-motion";
 import { RiReactjsLine, RiNodejsLine } from "react-icons/ri";
 import {
@@ -11,31 +10,26 @@ import {
   SiGreensock,
 } from "react-icons/si";
 
-// Stagger + fade-in (entry animation)
-const fadeUp = {
-  hidden: { opacity: 0, y: 20 },
-  visible: {
+const iconVariants = (duration) => ({
+  initial: { y: -10, opacity: 0 },
+  animate: {
+    y: [10, -10],
     opacity: 1,
-    y: 0,
-    transition: { duration: 0.4, ease: "easeOut" },
+    transition: {
+      duration: duration,
+      ease: "linear",
+      repeat: Infinity,
+      repeatType: "reverse",
+    },
   },
-};
+});
 
 const staggerContainer = {
-  hidden: {},
+  hidden: { opacity: 0 },
   visible: {
-    transition: { staggerChildren: 0.12 },
-  },
-};
-
-// FLOATING VARIANT
-const float = {
-  animate: {
-    y: [0, -10, 0],
+    opacity: 1,
     transition: {
-      duration: 4,
-      ease: "easeInOut",
-      repeat: Infinity,
+      staggerChildren: 0.15,
     },
   },
 };
@@ -123,19 +117,22 @@ const Technologies = () => {
         {techStack.map((tech, index) => (
           <motion.div
             key={index}
-            variants={fadeUp}
+            variants={iconVariants(2.5 + index * 0.2)}
+            initial="initial"
             animate="animate"
-            variants={float}
+            whileHover={{ scale: 1.1, rotate: index % 2 === 0 ? 5 : -5 }}
             className="
               flex flex-col items-center gap-2 sm:gap-3
-              px-4 py-3 sm:px-6 sm:py-4
-              rounded-xl sm:rounded-2xl
-              bg-white/5 backdrop-blur-md
-              border border-white/10
+              p-4 sm:p-6
+              rounded-2xl sm:rounded-3xl
+              bg-[#1a1a1a]/40 backdrop-blur-xl
+              border border-neutral-800 hover:border-accent/50
+              shadow-[0_0_15px_rgba(0,0,0,0.2)] hover:shadow-[0_0_25px_rgba(212,175,55,0.15)]
+              transition-colors duration-300 cursor-pointer
             "
           >
             {tech.icon}
-            <p className="text-[10px] sm:text-xs md:text-sm font-medium text-gray-300">
+            <p className="text-[10px] sm:text-xs md:text-sm font-medium text-gray-400 mt-2 tracking-wide font-sans">
               {tech.name}
             </p>
           </motion.div>

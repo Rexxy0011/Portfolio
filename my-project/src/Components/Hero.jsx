@@ -1,5 +1,4 @@
-import React from "react";
-import ProfilePic from "../assets/me.jpg";
+import ProfilePic from "../assets/me.webp";
 import { motion } from "framer-motion";
 
 // Motion variants
@@ -34,7 +33,7 @@ const float = {
 
 const Hero = () => {
   return (
-    <div className="pb-4 lg:mb-36">
+    <section className="pb-4 lg:mb-36">
       <motion.div
         className="flex flex-wrap lg:flex-row-reverse"
         variants={staggerContainer}
@@ -47,7 +46,9 @@ const Hero = () => {
           <motion.div className="flex justify-center lg:p-8" variants={fadeUp}>
             <motion.img
               src={ProfilePic}
-              alt="profilepic"
+              alt="Rex Umeh - Software Engineer"
+              width={800}
+              height={1142}
               className="border border-stone-900 rounded-3xl"
               variants={float}
               animate="animate"
@@ -89,7 +90,7 @@ const Hero = () => {
             <motion.a
               variants={fadeUp}
               href="/resume.pdf"
-              target="blank"
+              target="_blank"
               rel="noopener noreferrer"
               download
               className="bg-white rounded-full p-4 text-sm text-stone-800 mb-10"
@@ -99,7 +100,7 @@ const Hero = () => {
           </motion.div>
         </div>
       </motion.div>
-    </div>
+    </section>
   );
 };
 

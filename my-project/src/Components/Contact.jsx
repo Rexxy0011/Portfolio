@@ -1,8 +1,7 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { toast } from "react-hot-toast";
 import { MapPin, Mail, Phone } from "lucide-react";
 import { motion } from "framer-motion";
-
 // Floating Motion
 const float = {
   animate: {
@@ -17,7 +16,6 @@ const float = {
 
 const Contact = () => {
   const [formData, setFormData] = useState({
-    name: "",
     email: "",
     service: "",
     message: "",
@@ -37,7 +35,7 @@ const Contact = () => {
 
       if (res.ok) {
         toast.success("Your message has been sent successfully!");
-        setFormData({ name: "", email: "", service: "", message: "" });
+        setFormData({ email: "", service: "", message: "" });
       } else {
         toast.error("Failed to send message. Please try again.");
       }
@@ -133,19 +131,6 @@ const Contact = () => {
             autoComplete="off"
           >
             <div>
-              <label className="block text-sm mb-1">Full Name</label>
-              <input
-                type="text"
-                name="name"
-                value={formData.name}
-                onChange={handleChange}
-                placeholder="Enter your name"
-                required
-                className="w-full px-4 py-2 bg-transparent border border-gray-700 rounded-lg outline-none focus:border-accent"
-              />
-            </div>
-
-            <div>
               <label className="block text-sm mb-1">Email Address</label>
               <input
                 type="email"
@@ -188,13 +173,6 @@ const Contact = () => {
                 className="w-full px-4 py-2 bg-transparent border border-gray-700 rounded-lg outline-none focus:border-accent resize-none"
               ></textarea>
             </div>
-
-            <button
-              type="submit"
-              className="w-full mt-4 border-2 border-accent text-white font-semibold py-3 rounded-full hover:text-accent transition-all duration-300"
-            >
-              Send Message
-            </button>
           </form>
         </div>
       </div>

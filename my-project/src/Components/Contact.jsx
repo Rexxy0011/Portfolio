@@ -47,14 +47,14 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="py-24 px-6 sm:px-12 lg:px-24 bg-gradient-to-b from-[#0a0a0a] to-black text-white"
+      className="py-14 px-6 sm:px-12 lg:px-24 bg-gradient-to-b from-[#0a0a0a] to-black text-white"
     >
       {/* Header */}
-      <div className="text-center mb-12">
+      <div className="text-center mb-8">
         <h2 className="bg-gradient-to-r from-stone-200 via-stone-400 to-stone-700 bg-clip-text text-transparent text-4xl mb-3">
           Let’s Connect
         </h2>
-        <div className="h-1 w-24 bg-accent mx-auto rounded-full mb-6"></div>
+        <div className="h-1 w-24 bg-accent mx-auto rounded-full mb-4"></div>
         <p className="text-gray-400 max-w-2xl mx-auto text-sm sm:text-base">
           Have an idea, a product, or a vision you want to bring to life? Let’s
           connect and make it happen.
@@ -62,14 +62,14 @@ const Contact = () => {
       </div>
 
       {/* Content */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
         {/* LEFT - Contact Info WITH FLOAT */}
         <motion.div
           animate="animate"
           variants={float}
-          className="p-8 rounded-2xl bg-gradient-to-br from-[#0d0d0d]/70 to-[#111]/80 border border-accent/30 shadow-[0_0_25px_rgba(212,175,55,0.08)] backdrop-blur-sm"
+          className="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#0d0d0d]/70 to-[#111]/80 border border-accent/30 shadow-[0_0_25px_rgba(212,175,55,0.08)] backdrop-blur-sm"
         >
-          <h3 className="text-2xl mb-10">Contact info</h3>
+          <h3 className="text-2xl mb-6">Contact info</h3>
 
           <div className="space-y-6">
             {/* Address */}

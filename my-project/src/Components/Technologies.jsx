@@ -91,7 +91,7 @@ const techStack = [
 
 const Technologies = () => {
   return (
-    <section className="relative py-24 text-center ">
+    <section className="relative py-12 sm:py-16 text-center ">
       {/* Glow */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.05),transparent_70%)] pointer-events-none"></div>
 
@@ -101,7 +101,7 @@ const Technologies = () => {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
         viewport={{ once: true }}
-        className=" bg-gradient-to-r from-stone-400 to-stone-700 bg-clip-text text-transparent text-3xl sm:text-4xl mb-16 tracking-tight text-accent relative z-10"
+        className=" bg-gradient-to-r from-stone-400 to-stone-700 bg-clip-text text-transparent text-3xl sm:text-4xl mb-10 tracking-tight text-accent relative z-10"
       >
         Technology Stack
       </motion.h1>
@@ -112,7 +112,7 @@ const Technologies = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-80px" }}
-        className="flex flex-wrap justify-center gap-4 sm:gap-6 lg:gap-8 px-4 sm:px-6 relative z-10"
+        className="flex flex-wrap justify-center gap-3 sm:gap-4 lg:gap-5 px-4 sm:px-6 relative z-10"
       >
         {techStack.map((tech, index) => (
           <motion.div

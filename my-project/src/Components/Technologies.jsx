@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { RiReactjsLine, RiNodejsLine } from "react-icons/ri";
 import {
+  SiNextdotjs,
   SiTailwindcss,
   SiMongodb,
   SiExpress,
@@ -39,6 +40,12 @@ const techStack = [
     name: "React.js",
     icon: (
       <RiReactjsLine className="text-xl sm:text-2xl lg:text-3xl text-cyan-400" />
+    ),
+  },
+  {
+    name: "Next.js",
+    icon: (
+      <SiNextdotjs className="text-xl sm:text-2xl lg:text-3xl text-white" />
     ),
   },
   {
